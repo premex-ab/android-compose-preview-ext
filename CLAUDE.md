@@ -27,6 +27,13 @@ Publish locally for testing:
 
 **Requirements:** JDK 17+ (toolchain targets 21), Gradle 9.0.0 (via wrapper).
 
+## CI storage
+
+Use [Premex private S3](https://github.com/premex-ab/infra/blob/main/selfhosted/storage/build-artifacts.md)
+when future CI jobs need to pass build outputs to another job. Build and test
+the library in CI. Publish releases and snapshots through the existing Maven
+Central workflows. GitHub Actions retains failed test reports for three days.
+
 ## Architecture
 
 Two Gradle modules:
